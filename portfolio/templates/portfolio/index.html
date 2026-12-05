@@ -1,0 +1,832 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pranjal Shukla | Python Backend, DevOps, Multi-Cloud &amp; GenAI Engineer</title>
+  <meta name="description" content="Pranjal Shukla — Senior Python Backend, DevOps, Multi-Cloud & Generative AI Engineer. Building scalable microservices, Kafka streaming, Kubernetes CI/CD, PostgreSQL/MongoDB/Cassandra databases, and production LangGraph/RAG platforms.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'portfolio/css/styles.css' %}?v={{ static_v }}">
+</head>
+<body>
+  <!-- Subtle Topographic / Grid Backdrop -->
+  <div class="ambient-backdrop" aria-hidden="true">
+    <div class="glow-sphere sphere-1"></div>
+    <div class="glow-sphere sphere-2"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Left Floating Section Rail (Desktop) -->
+  <aside class="section-rail" aria-label="Section Quick Jump">
+    <a href="#hero" class="rail-item active" data-section="hero" title="Home">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg>
+    </a>
+    <a href="#about" class="rail-item" data-section="about" title="About &amp; Architecture">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+    </a>
+    <a href="#skills" class="rail-item" data-section="skills" title="Tech Stack &amp; Tool Usage">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+    </a>
+    <a href="#projects" class="rail-item" data-section="projects" title="Projects">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+    </a>
+    <a href="#architectures" class="rail-item" data-section="architectures" title="Architecture &amp; Lab">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4"/></svg>
+    </a>
+    <a href="#contact" class="rail-item" data-section="contact" title="Contact">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+    </a>
+  </aside>
+
+  <!-- Floating Pill Header -->
+  <header class="site-header">
+    <div class="nav-pill">
+      <a href="#hero" class="brand-logo" id="brand-logo-link">
+        <span class="brand-mark">PS</span>
+        <span class="logo-name">Pranjal Shukla</span>
+      </a>
+
+      <nav class="nav-links" id="main-navigation" aria-label="Primary">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Tech Stack</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#architectures" class="nav-link">System Design</a>
+        <a href="#playground" class="nav-link">Live Lab</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle dark/light theme" title="Toggle Light / Dark Theme">
+          <span class="sun-icon" aria-hidden="true">☀</span>
+          <span class="moon-icon" aria-hidden="true">☾</span>
+          <span class="theme-label-dark">Dark</span>
+          <span class="theme-label-light">Light</span>
+        </button>
+
+        <a href="#contact" class="btn-pill-cta" id="nav-contact-btn">Hire Me</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================================================================
+         3-COLUMN FIGMA HERO SECTION
+         ================================================================ -->
+    <section class="hero-section" id="hero">
+      <div class="hero-role-banner">
+        <span class="hero-role-kicker">Python Backend &bull; DevOps &bull; Multi-Cloud &bull; GenAI</span>
+      </div>
+
+      <div class="hero-grid-3col">
+        <!-- Column 1: Signature Engineer Profile Card -->
+        <aside class="profile-frame-card">
+          <div class="profile-avatar-ring">
+            <img
+              src="{% static 'portfolio/img/pranjal_headshot.jpg' %}?v={{ static_v }}"
+              alt="Pranjal Shukla portrait"
+              class="profile-avatar-img"
+            >
+            <span class="avatar-online-dot" title="Available for opportunities"></span>
+          </div>
+          <h2 class="profile-card-name">Pranjal Shukla</h2>
+          <p class="profile-card-role">Senior Python Backend &bull; DevOps &amp; GenAI</p>
+
+          <div class="profile-meta-list">
+            <div class="profile-meta-row">
+              <span class="meta-icon">✉</span>
+              <span class="meta-val">pranjalshuklaji2002@gmail.com</span>
+            </div>
+            <div class="profile-meta-row">
+              <span class="meta-icon">☁</span>
+              <span class="meta-val">AWS &bull; GCP &bull; Azure &bull; K8s</span>
+            </div>
+            <div class="profile-meta-row">
+              <span class="meta-icon">🏢</span>
+              <span class="meta-val">Barclays &bull; Maersk &bull; Netomi</span>
+            </div>
+            <div class="profile-meta-row">
+              <span class="meta-icon">⚡</span>
+              <span class="meta-val">Backends, CI/CD, DBs &amp; Agents</span>
+            </div>
+          </div>
+
+          <div class="profile-mini-tags">
+            <span>Python</span>
+            <span>FastAPI</span>
+            <span>Kafka</span>
+            <span>Docker/K8s</span>
+            <span>LangGraph</span>
+            <span>MongoDB</span>
+          </div>
+
+          <div class="profile-card-actions">
+            <a href="#contact" class="btn-card-solid">Get In Touch</a>
+            <button class="btn-card-outline" id="hero-copy-email" type="button">Copy Email</button>
+          </div>
+        </aside>
+
+        <!-- Column 2: Clean Hero Headline & Intro -->
+        <div class="hero-center-content">
+          <h1 class="hero-title">
+            Hey, I’m <span class="hero-text-mint">Pranjal</span>,<br>
+            <span class="hero-text-sky">Python Backend</span>,<br>
+            DevOps, Cloud &amp; <span class="hero-text-purple">GenAI</span> Engineer
+          </h1>
+
+          <p class="hero-bio">
+            I engineer resilient Python backends, multi-cloud DevOps/CI-CD pipelines (AWS, GCP, Azure, Kubernetes), high-throughput Kafka &amp; Temporal systems, polyglot databases, and production LangGraph/RAG platforms — while also designing end-to-end system architectures.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#contact" class="btn-mint-cta" id="hero-talk-btn">
+              <span>Let’s Talk</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#skills" class="btn-dark-outline" id="hero-stack-btn">
+              <span>Explore {{ total_tools }}+ Tools &amp; Usage</span>
+            </a>
+          </div>
+
+          <div class="hero-social-row">
+            <a href="https://github.com/Pranjal7879" target="_blank" rel="noopener" class="social-icon-pill" title="GitHub: Pranjal7879">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a href="mailto:pranjalshuklaji2002@gmail.com" class="social-icon-pill" title="Email Pranjal">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <span>Email</span>
+            </a>
+            <a href="#playground" class="social-icon-pill" title="Interactive Systems Lab">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              <span>Interactive Lab</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Column 3: Vertical Stat Pill -->
+        <div class="hero-stat-pill">
+          <div class="stat-pill-row">
+            <span class="stat-pill-num">{{ total_tools }}+</span>
+            <span class="stat-pill-label">Production<br>Tech Tools</span>
+          </div>
+          <div class="stat-pill-divider"></div>
+          <div class="stat-pill-row">
+            <span class="stat-pill-num">5</span>
+            <span class="stat-pill-label">Enterprise<br>Platforms</span>
+          </div>
+          <div class="stat-pill-divider"></div>
+          <div class="stat-pill-row">
+            <span class="stat-pill-num">3</span>
+            <span class="stat-pill-label">Multi-Cloud<br>AWS•GCP•Azure</span>
+          </div>
+          <div class="stat-pill-divider"></div>
+          <div class="stat-pill-row">
+            <span class="stat-pill-num">99.99%</span>
+            <span class="stat-pill-label">System<br>Uptime SLA</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         ABOUT ME & ENGINEERING SCOPE BENTO
+         ================================================================ -->
+    <section class="section-container" id="about">
+      <div class="section-divider-ornament" aria-hidden="true"><span></span></div>
+
+      <div class="bento-about-card">
+        <div class="bento-header-row">
+          <span class="bento-pill">About Me</span>
+          <span class="bento-mono-tag">Python Backend &bull; DevOps &bull; Cloud &bull; GenAI</span>
+        </div>
+        <h2 class="bento-title">Full-Spectrum Backend, Cloud &amp; GenAI Engineering — Plus System Design</h2>
+        <p class="bento-desc">
+          I’m <strong>Pranjal Shukla</strong>, a Senior Python Backend, DevOps, Cloud, and Generative AI Engineer. Alongside writing high-concurrency production Python services and automating Kubernetes/CI-CD infrastructure, I also handle end-to-end <strong>system architecture (HLD/LLD)</strong> when needed — from banking-grade provisioning at <strong>Barclays</strong> and global maritime automation at <strong>Maersk</strong>, to autonomous multi-agent Playbooks at <strong>Netomi</strong> and AI video pipelines at <strong>Tribute AI</strong>.
+        </p>
+      </div>
+
+      <div class="bento-two-col">
+        <div class="bento-sub-card">
+          <h3 class="bento-sub-title">Backend, Cloud &amp; DevOps Depth</h3>
+          <ul class="bento-bullet-list">
+            <li><strong>Python Backends:</strong> FastAPI, Django, Flask, AsyncIO, Pydantic v2, gRPC, WebSockets</li>
+            <li><strong>Event &amp; Workflow Mesh:</strong> Apache Kafka (20k+ msg/s), Offset Explorer, Temporal.io, Celery, RabbitMQ</li>
+            <li><strong>Polyglot Databases:</strong> PostgreSQL, MongoDB, Apache Cassandra, MySQL, Redis, Valkey &amp; DBeaver</li>
+            <li><strong>Cloud &amp; DevOps:</strong> AWS, GCP, Azure, Docker, Kubernetes, Jenkins, GitLab CI, Bitbucket, Terraform</li>
+          </ul>
+        </div>
+
+        <div class="bento-sub-card">
+          <h3 class="bento-sub-title">GenAI Engineering &amp; Architecture</h3>
+          <ul class="bento-bullet-list">
+            <li><strong>Agentic Workflows:</strong> LangGraph cyclical StateGraphs, Playbooks, Recipes &amp; human-in-the-loop</li>
+            <li><strong>Production RAG:</strong> Hybrid BM25 + Dense search, Cohere Reranking, Pinecone, ChromaDB, Milvus, pgvector</li>
+            <li><strong>LLM Ops &amp; Speech:</strong> Guardrails, evals, Redis semantic caching (-68% cost), OpenAI Whisper AI ASR</li>
+            <li><strong>Architecture &amp; Migration:</strong> Multi-cloud failover, Saga compensation &amp; Non-EP &rarr; EP zero-loss serialization</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SKILLS & TECHNOLOGIES: VISUAL ICON TILES + HOW I USE EVERY TOOL
+         ================================================================ -->
+    <section class="section-container" id="skills">
+      <div class="section-divider-ornament" aria-hidden="true"><span></span></div>
+
+      <div class="section-header">
+        <span class="section-badge">Skills &amp; Technologies</span>
+        <h2 class="section-title">Vast Tech Arsenal — What I Use &amp; How I Use It</h2>
+        <p class="section-subtitle">Click or hover any tile to see how I use it in production, or click <strong>Show All Usage Details</strong> to expand every tool.</p>
+      </div>
+
+      <!-- Filter Bar + View Mode Toggle -->
+      <div class="skills-toolbar">
+        <div class="skills-filter-pills" role="tablist" aria-label="Filter skills by domain">
+          <button class="filter-pill active" data-filter="all">All Layers ({{ total_tools }})</button>
+          {% for group in tool_stack %}
+          <button class="filter-pill" data-filter="{{ group.category_id }}">{{ group.category_label }}</button>
+          {% endfor %}
+        </div>
+
+        <div class="skills-toolbar-right">
+          <div class="tooling-search-wrap">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+            <input type="text" id="tool-search-input" placeholder="Filter tool (MongoDB, Cassandra, DBeaver, LangGraph...)" aria-label="Filter tools">
+          </div>
+          <button class="view-mode-btn" id="toggle-usage-view" type="button">Show All Usage Details</button>
+        </div>
+      </div>
+
+      <!-- Live Interactive Spotlight -->
+      <div class="tool-spotlight-card" id="tool-spotlight">
+        <div class="spotlight-left">
+          <div class="spotlight-icon-box" id="spotlight-icon" style="--tile-color: #3776ab;">Py</div>
+          <div>
+            <div class="spotlight-meta">
+              <span class="spotlight-name" id="spotlight-name">Python 3.12+ &amp; AsyncIO</span>
+              <span class="spotlight-role" id="spotlight-role">Core Runtime</span>
+            </div>
+            <div class="spotlight-usedin" id="spotlight-usedin">Used in: All Production Systems</div>
+          </div>
+        </div>
+        <p class="spotlight-usage" id="spotlight-usage">
+          Building non-blocking AsyncIO microservices, high-concurrency Kafka consumers, typed Pydantic v2 models, and multi-threaded AI/media pipelines.
+        </p>
+      </div>
+
+      <!-- Figma Visual Icon Tiles Grid -->
+      <div class="figma-tools-container" id="figma-tools-container">
+        {% for group in tool_stack %}
+        <div class="tool-layer-section" data-category="{{ group.category_id }}">
+          <div class="layer-label-row">
+            <span class="layer-dot dot-{{ group.accent }}"></span>
+            <h3 class="layer-heading">{{ group.category_label }}</h3>
+          </div>
+
+          <div class="figma-tiles-grid">
+            {% for tool in group.tools %}
+            <button
+              type="button"
+              class="figma-tool-tile{% if forloop.parentloop.first and forloop.first %} active{% endif %}"
+              data-name="{{ tool.name }}"
+              data-short="{{ tool.short }}"
+              data-color="{{ tool.color }}"
+              data-role="{{ tool.role }}"
+              data-usedin="{{ tool.used_in }}"
+              data-usage="{{ tool.usage }}"
+              data-tool-text="{{ tool.name|lower }} {{ tool.role|lower }} {{ tool.usage|lower }} {{ tool.used_in|lower }}"
+            >
+              <div class="tile-icon-square" style="--tile-color: {{ tool.color }};">
+                <span>{{ tool.short }}</span>
+              </div>
+              <div class="tile-meta">
+                <span class="tile-name">{{ tool.name }}</span>
+                <span class="tile-role">{{ tool.role }}</span>
+              </div>
+              <p class="tile-expanded-usage">{{ tool.usage }}</p>
+            </button>
+            {% endfor %}
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+
+      <div class="tooling-empty-state" id="tooling-empty-state" style="display: none;">
+        No tools matched your search. Clear the filter or choose <strong>All Layers</strong>.
+      </div>
+    </section>
+
+    <!-- ================================================================
+         MY PROJECTS: FIGMA VISUAL PREVIEW CARDS + CASE STUDY MODAL
+         ================================================================ -->
+    <section class="section-container" id="projects">
+      <div class="section-divider-ornament" aria-hidden="true"><span></span></div>
+
+      <div class="section-header">
+        <span class="section-badge">My Projects</span>
+        <h2 class="section-title">Featured Production Systems &amp; Case Studies</h2>
+        <p class="section-subtitle">Click any project card to open its full engineering breakdown, architecture flow, and tech stack.</p>
+      </div>
+
+      <div class="figma-projects-grid">
+        {% for project in projects %}
+        <article class="figma-project-card" data-project-idx="{{ forloop.counter0 }}">
+          <div class="project-preview-canvas theme-{{ project.preview_theme }}">
+            <div class="preview-topbar">
+              <span class="preview-dots"><i></i><i></i><i></i></span>
+              <span class="preview-company-tag">{{ project.company }}</span>
+            </div>
+            <div class="preview-flow-nodes">
+              {% for node in project.preview_nodes %}
+              <span class="preview-node-chip">{{ node }}</span>
+              {% if not forloop.last %}<span class="preview-arrow">&rarr;</span>{% endif %}
+              {% endfor %}
+            </div>
+            <div class="preview-subbar">{{ project.preview_subtitle }}</div>
+          </div>
+
+          <div class="figma-project-body">
+            <div class="project-header-top">
+              <span class="company-badge {{ project.company_badge_class }}">{{ project.company }}</span>
+              <span class="project-domain">{{ project.domain }}</span>
+            </div>
+            <h3 class="project-title">{{ project.title }}</h3>
+            <p class="project-summary">{{ project.summary }}</p>
+
+            <div class="project-tags">
+              {% for tag in project.tech_stack|slice:":5" %}
+              <span>{{ tag }}</span>
+              {% endfor %}
+              {% if project.tech_stack|length > 5 %}
+              <span class="tag-more">+{{ project.tech_stack|length|add:"-5" }} more</span>
+              {% endif %}
+            </div>
+
+            <div class="project-footer">
+              <span class="project-stat">{{ project.highlight_stat }}</span>
+              <button type="button" class="project-modal-trigger" data-project-idx="{{ forloop.counter0 }}">
+                View Case Study &rarr;
+              </button>
+            </div>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SYSTEM DESIGN & ARCHITECTURE BLUEPRINTS
+         ================================================================ -->
+    <section class="section-container" id="architectures">
+      <div class="section-divider-ornament" aria-hidden="true"><span></span></div>
+
+      <div class="section-header">
+        <span class="section-badge">System Design &amp; Architecture</span>
+        <h2 class="section-title">Production System Blueprints</h2>
+        <p class="section-subtitle">Practical backend, DevOps, database, and GenAI patterns engineered for scale, low latency, and reliability.</p>
+      </div>
+
+      <div class="arch-cards-grid">
+        <div class="arch-card">
+          <div class="arch-card-header">
+            <div class="arch-tag">Distributed Systems &amp; Sagas</div>
+            <span class="arch-tech">Kafka + Offset Explorer + Temporal + Valkey + K8s</span>
+          </div>
+          <h3 class="arch-title">Event-Driven Microservices &amp; Multi-Cloud Failover</h3>
+          <p class="arch-desc">
+            Decoupled Python AsyncIO services ingesting 20k+ events/sec via Kafka, audited with Offset Explorer, locked via Valkey, and persisted across PostgreSQL &amp; Cassandra on AWS, GCP, and Azure.
+          </p>
+          <div class="arch-diagram">
+            <div class="flow-step">API Gateway &rarr; FastAPI / Django &rarr; Kafka Topic &rarr; Offset Explorer Lag Audit</div>
+            <div class="flow-step">Consumer Pool &rarr; Valkey Mutex &rarr; Temporal Saga &rarr; PostgreSQL / Cassandra + K8s</div>
+          </div>
+          <div class="arch-highlights">
+            <span>99.99% banking reliability</span>
+            <span>Zero message loss &amp; DLQ</span>
+            <span>Jenkins / GitLab canary CI/CD</span>
+          </div>
+        </div>
+
+        <div class="arch-card">
+          <div class="arch-card-header">
+            <div class="arch-tag">Enterprise RAG Architecture</div>
+            <span class="arch-tech">LangChain + Pinecone / Chroma + Redis + Bedrock</span>
+          </div>
+          <h3 class="arch-title">Hybrid Semantic RAG with Semantic Caching</h3>
+          <p class="arch-desc">
+            Two-stage retrieval combining dense embeddings with BM25 keyword matching, Cohere cross-encoder re-ranking, guardrails, and Redis/Valkey semantic caching cutting LLM cost by 68%.
+          </p>
+          <div class="arch-diagram">
+            <div class="flow-step">Ingestion &rarr; Semantic Chunking &rarr; Dense + Sparse Vectors &rarr; Pinecone / Milvus</div>
+            <div class="flow-step">Query &rarr; Valkey Cache &rarr; Hybrid Search &rarr; Cohere Rerank &rarr; Guardrails &rarr; LLM</div>
+          </div>
+          <div class="arch-highlights">
+            <span>&lt;45ms vector query latency</span>
+            <span>68% LLM cost savings</span>
+            <span>Hallucination guardrails</span>
+          </div>
+        </div>
+
+        <div class="arch-card">
+          <div class="arch-card-header">
+            <div class="arch-tag">Agentic AI Platform</div>
+            <span class="arch-tech">LangGraph + FastAPI + MongoDB + Valkey</span>
+          </div>
+          <h3 class="arch-title">Autonomous Multi-Agent Playbooks &amp; EP Migration</h3>
+          <p class="arch-desc">
+            Stateful cyclical LangGraph engine powering enterprise conversational Playbooks and Recipes backed by MongoDB &amp; Valkey, with zero-loss serialization from Non-EP sandboxes to Enterprise Production.
+          </p>
+          <div class="arch-diagram">
+            <div class="flow-step">WebSocket &rarr; Supervisor Graph &rarr; Worker &amp; Critic Nodes &rarr; Valkey + MongoDB</div>
+            <div class="flow-step">Non-EP Sandbox &rarr; Deterministic Serializer &rarr; Validation &rarr; Enterprise Prod</div>
+          </div>
+          <div class="arch-highlights">
+            <span>1M+ daily interventions</span>
+            <span>Conditional retry edges</span>
+            <span>Multi-tenant isolation</span>
+          </div>
+        </div>
+
+        <div class="arch-card">
+          <div class="arch-card-header">
+            <div class="arch-tag">AI Media Pipeline</div>
+            <span class="arch-tech">FastAPI + Celery + Whisper AI + FFmpeg + AWS S3</span>
+          </div>
+          <h3 class="arch-title">Asynchronous Speech-Aligned Video Processing</h3>
+          <p class="arch-desc">
+            Distributed media pipeline combining chunked S3 uploads, parallel Celery worker pools, OpenAI Whisper AI word-level ASR timestamps, MySQL job tracking, and multi-threaded FFmpeg 4K stitching.
+          </p>
+          <div class="arch-diagram">
+            <div class="flow-step">S3 Chunked Upload &rarr; FastAPI &rarr; Redis Broker &rarr; Parallel Celery Worker Pool</div>
+            <div class="flow-step">Whisper Word Timestamps + FFmpeg 4K &amp; LUFS Normalize &rarr; S3 Pre-Signed URL</div>
+          </div>
+          <div class="arch-highlights">
+            <span>60% faster video rendering</span>
+            <span>Word-level subtitle sync</span>
+            <span>Docker failure recovery</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         UNIFIED INTERACTIVE SYSTEMS LAB
+         ================================================================ -->
+    <section class="section-container" id="playground">
+      <span id="temporal-playground" class="anchor-offset"></span>
+      <div class="section-divider-ornament" aria-hidden="true"><span></span></div>
+
+      <div class="section-header">
+        <span class="section-badge">Interactive Systems Lab</span>
+        <h2 class="section-title">Live Execution &amp; Telemetry Simulators</h2>
+        <p class="section-subtitle">Explore live execution traces across GenAI RAG graphs, Kafka multi-cloud pipelines, and Temporal workflows.</p>
+      </div>
+
+      <div class="lab-mode-tabs" role="tablist" aria-label="Simulator Mode">
+        <button class="lab-mode-tab active" data-lab="genai" role="tab" aria-selected="true">
+          <span class="lab-tab-title">1. LangGraph &amp; Hybrid RAG</span>
+          <span class="lab-tab-sub">Vector DBs &bull; Multi-Agent &bull; Bedrock/Vertex</span>
+        </button>
+        <button class="lab-mode-tab" data-lab="streaming" role="tab" aria-selected="false">
+          <span class="lab-tab-title">2. Kafka, DevOps &amp; Multi-Cloud</span>
+          <span class="lab-tab-sub">Offset Explorer &bull; Valkey &bull; K8s Canary</span>
+        </button>
+        <button class="lab-mode-tab" data-lab="temporal" role="tab" aria-selected="false">
+          <span class="lab-tab-title">3. Temporal.io Durable Sagas</span>
+          <span class="lab-tab-sub">Retries &bull; State Replay &bull; Compensation</span>
+        </button>
+      </div>
+
+      <!-- LAB PANEL 1: LangGraph & RAG -->
+      <div class="playground-box lab-panel active" id="lab-panel-genai">
+        <div class="playground-controls">
+          <div class="preset-group">
+            <span class="control-label">GenAI Scenarios:</span>
+            <button class="preset-btn active" data-preset="rag">1. Enterprise Hybrid RAG</button>
+            <button class="preset-btn" data-preset="langgraph">2. LangGraph Multi-Agent Loop</button>
+            <button class="preset-btn" data-preset="multicloud">3. Multi-Cloud AI Dispatcher</button>
+          </div>
+          <div class="query-input-bar">
+            <input type="text" id="demo-query-input" value="Retrieve quarterly revenue trends and check vector store for anomalous expenditure signals." placeholder="Enter custom query or task...">
+            <button class="btn-mint-cta" id="run-pipeline-btn" type="button">
+              <span id="run-btn-text">Execute AI Pipeline</span>
+              <span class="spinner" id="pipeline-spinner" style="display: none;"></span>
+            </button>
+          </div>
+        </div>
+
+        <div class="pipeline-workflow-nodes" id="workflow-nodes">
+          <div class="node-step"><div class="step-badge">Step 1</div><div class="step-icon">🎯</div><div class="step-name">Query Router</div><div class="step-sub">LangChain LCEL</div></div>
+          <div class="connector-line"></div>
+          <div class="node-step"><div class="step-badge">Step 2</div><div class="step-icon">🔢</div><div class="step-name">Dense Embeddings</div><div class="step-sub">3072-dim vectors</div></div>
+          <div class="connector-line"></div>
+          <div class="node-step"><div class="step-badge">Step 3</div><div class="step-icon">🗄️</div><div class="step-name">Vector Search</div><div class="step-sub">Pinecone / Chroma</div></div>
+          <div class="connector-line"></div>
+          <div class="node-step"><div class="step-badge">Step 4</div><div class="step-icon">🕸️</div><div class="step-name">LangGraph Loop</div><div class="step-sub">Multi-Agent State</div></div>
+          <div class="connector-line"></div>
+          <div class="node-step"><div class="step-badge">Step 5</div><div class="step-icon">✨</div><div class="step-name">Cloud Dispatch</div><div class="step-sub">AWS/Azure/GCP</div></div>
+        </div>
+
+        <div class="pipeline-output-grid">
+          <div class="output-console">
+            <div class="console-header"><span>Realtime Execution Logs</span><span class="status-badge-ok">CONNECTED</span></div>
+            <div class="console-body" id="console-logs">
+              <div class="log-line text-muted">[System Initialized] LangGraph state machine &amp; Valkey semantic cache ready.</div>
+              <div class="log-line text-muted">[Vector DB Engine] ChromaDB + Pinecone clusters connected.</div>
+              <div class="log-line text-info">[Backend] FastAPI + Django async runtime listening for incoming requests.</div>
+              <div class="log-line text-success">&gt; Click "Execute AI Pipeline" above to run live trace.</div>
+            </div>
+          </div>
+          <div class="metrics-panel">
+            <div class="console-header"><span>Pipeline Telemetry</span><span>OpenTelemetry</span></div>
+            <div class="telemetry-items">
+              <div class="telemetry-row"><span>Vector Recall Rate:</span><strong class="highlight-val" id="metric-recall">99.4%</strong></div>
+              <div class="telemetry-row"><span>Cosine Similarity:</span><strong class="highlight-val" id="metric-similarity">0.942</strong></div>
+              <div class="telemetry-row"><span>Total Latency:</span><strong class="highlight-val" id="metric-latency">42 ms</strong></div>
+              <div class="telemetry-row"><span>Token Efficiency:</span><strong class="highlight-val" id="metric-tokens">380 tokens</strong></div>
+              <div class="telemetry-row"><span>Agent Graph Hops:</span><strong class="highlight-val" id="metric-hops">4 nodes</strong></div>
+              <div class="telemetry-row"><span>Cloud Target:</span><strong class="highlight-val" id="metric-cloud">AWS Bedrock / GCP Vertex</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- LAB PANEL 2: Kafka Streaming & Multi-Cloud -->
+      <div class="playground-box lab-panel" id="lab-panel-streaming">
+        <div class="playground-controls">
+          <div class="preset-group">
+            <span class="control-label">Backend &amp; DevOps Scenarios:</span>
+            <button class="preset-btn stream-preset-btn active" data-spreset="kafka">1. Kafka + Offset Explorer Lag Audit</button>
+            <button class="preset-btn stream-preset-btn" data-spreset="k8s">2. Multi-Cloud K8s Canary &amp; CI/CD</button>
+            <button class="preset-btn stream-preset-btn" data-spreset="valkey">3. Valkey Mutex + Celery Burst</button>
+          </div>
+          <div class="query-input-bar">
+            <input type="text" id="stream-input" value="Stream: kafka://telemetry.network.events (partitions=12, group='helios-consumers')" placeholder="Streaming topology command...">
+            <button class="btn-mint-cta" id="run-stream-btn" type="button">
+              <span id="stream-btn-text">Simulate Pipeline Flow</span>
+              <span class="spinner" id="stream-spinner" style="display: none;"></span>
+            </button>
+          </div>
+        </div>
+
+        <div class="pipeline-workflow-nodes" id="stream-workflow-nodes">
+          <div class="node-step"><div class="step-badge">Stage 1</div><div class="step-icon">⚡</div><div class="step-name">Kafka Ingress</div><div class="step-sub">20k+ events/sec</div></div>
+          <div class="connector-line"></div>
+          <div class="node-step"><div class="step-badge">Stage 2</div><div class="step-icon">🧭</div><div class="step-name">Offset Explorer</div><div class="step-sub">Lag &amp; Partition Check</div></div>
+          <div class="connector-line"></div>
+          <div class="node-step"><div class="step-badge">Stage 3</div><div class="step-icon">🔒</div><div class="step-name">Valkey / Redis</div><div class="step-sub">State &amp; Mutex</div></div>
+          <div class="connector-line"></div>
+          <div class="node-step"><div class="step-badge">Stage 4</div><div class="step-icon">☸️</div><div class="step-name">K8s Worker Fleet</div><div class="step-sub">HPA Autoscaling</div></div>
+          <div class="connector-line"></div>
+          <div class="node-step"><div class="step-badge">Stage 5</div><div class="step-icon">☁️</div><div class="step-name">Multi-Cloud Sync</div><div class="step-sub">AWS / GCP / Azure</div></div>
+        </div>
+
+        <div class="pipeline-output-grid">
+          <div class="output-console">
+            <div class="console-header"><span>Distributed Stream &amp; Infra Trace</span><span class="status-badge-ok">CLUSTER HEALTHY</span></div>
+            <div class="console-body" id="stream-console-logs">
+              <div class="log-line text-muted">[Kafka Broker] 12 partitions active across 3 availability zones.</div>
+              <div class="log-line text-muted">[Offset Explorer] Consumer lag nominal (&lt;15ms) across helios-consumers.</div>
+              <div class="log-line text-info">[CI/CD] Jenkins + GitLab + Bitbucket pipelines verified container digests.</div>
+              <div class="log-line text-success">&gt; Click "Simulate Pipeline Flow" above to run distributed trace.</div>
+            </div>
+          </div>
+          <div class="metrics-panel">
+            <div class="console-header"><span>Infrastructure Telemetry</span><span>Prometheus</span></div>
+            <div class="telemetry-items">
+              <div class="telemetry-row"><span>Throughput:</span><strong class="highlight-val" id="smetric-throughput">21,400 msg/s</strong></div>
+              <div class="telemetry-row"><span>Consumer Lag:</span><strong class="highlight-val" id="smetric-lag">0 offsets (11ms)</strong></div>
+              <div class="telemetry-row"><span>Cache Hit Ratio:</span><strong class="highlight-val" id="smetric-cache">96.8% (Valkey)</strong></div>
+              <div class="telemetry-row"><span>Active K8s Pods:</span><strong class="highlight-val" id="smetric-pods">24 / 24 Ready</strong></div>
+              <div class="telemetry-row"><span>CI/CD Gate:</span><strong class="highlight-val" id="smetric-cicd">Jenkins + GitLab Pass</strong></div>
+              <div class="telemetry-row"><span>Failover Posture:</span><strong class="highlight-val" id="smetric-cloud">AWS + GCP + Azure</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- LAB PANEL 3: Temporal.io -->
+      <div class="playground-box lab-panel" id="lab-panel-temporal">
+        <div class="playground-controls">
+          <div class="preset-group">
+            <span class="control-label">Temporal Workflows:</span>
+            <button class="preset-btn temporal-preset-btn active" data-tpreset="barclays">1. Barclays Ultron: Provisioning Saga</button>
+            <button class="preset-btn temporal-preset-btn" data-tpreset="maersk">2. Maersk Helios: Multi-Switch Rollout</button>
+            <button class="preset-btn temporal-preset-btn" data-tpreset="tribute">3. Tribute AI: Video Processing Pipeline</button>
+          </div>
+          <div class="query-input-bar">
+            <input type="text" id="temporal-workflow-input" value="Workflow: NetworkDeviceProvisioningWorkflow(device_id='LON-CORE-SW-04', tenant='Barclays-UK')" placeholder="Workflow invocation signature...">
+            <button class="btn-mint-cta" id="run-temporal-btn" type="button">
+              <span id="temporal-btn-text">Execute Temporal Workflow</span>
+              <span class="spinner" id="temporal-spinner" style="display: none;"></span>
+            </button>
+          </div>
+        </div>
+
+        <div class="pipeline-workflow-nodes" id="temporal-workflow-nodes">
+          <div class="node-step"><div class="step-badge">Activity 1</div><div class="step-icon">📋</div><div class="step-name">Validate Intent</div><div class="step-sub">Policy &amp; Schema</div></div>
+          <div class="connector-line"></div>
+          <div class="node-step"><div class="step-badge">Activity 2</div><div class="step-icon">🔒</div><div class="step-name">Acquire Mutex</div><div class="step-sub">Redis / Valkey</div></div>
+          <div class="connector-line"></div>
+          <div class="node-step"><div class="step-badge">Activity 3</div><div class="step-icon">⚙️</div><div class="step-name">Deploy Config</div><div class="step-sub">NETCONF Push (Retry)</div></div>
+          <div class="connector-line"></div>
+          <div class="node-step"><div class="step-badge">Activity 4</div><div class="step-icon">🩺</div><div class="step-name">BGP Telemetry</div><div class="step-sub">Convergence Check</div></div>
+          <div class="connector-line"></div>
+          <div class="node-step"><div class="step-badge">Activity 5</div><div class="step-icon">📢</div><div class="step-name">Emit Event</div><div class="step-sub">Kafka Sink &amp; Release</div></div>
+        </div>
+
+        <div class="pipeline-output-grid">
+          <div class="output-console">
+            <div class="console-header"><span>Temporal Event History &amp; Logs</span><span class="status-badge-ok">WORKER POLL READY</span></div>
+            <div class="console-body" id="temporal-console-logs">
+              <div class="log-line text-muted">[Temporal Worker] Listening on TaskQueue: "network-provisioning-queue" (Python SDK)</div>
+              <div class="log-line text-muted">[Cluster] Connected to Temporal Frontend Service (PostgreSQL persistence).</div>
+              <div class="log-line text-info">[Workflow Definition] NetworkDeviceProvisioningWorkflow registered with Saga compensation.</div>
+              <div class="log-line text-success">&gt; Click "Execute Temporal Workflow" above to trigger live Temporal execution trace.</div>
+            </div>
+          </div>
+          <div class="metrics-panel">
+            <div class="console-header"><span>Temporal Telemetry</span><span>Workflow State</span></div>
+            <div class="telemetry-items">
+              <div class="telemetry-row"><span>Workflow Status:</span><strong class="highlight-val" id="tmetric-status" style="color: #10b981;">COMPLETED</strong></div>
+              <div class="telemetry-row"><span>Workflow ID:</span><strong class="highlight-val" id="tmetric-wfid">wf-ultron-9482</strong></div>
+              <div class="telemetry-row"><span>Task Queue:</span><strong class="highlight-val" id="tmetric-queue">network-provisioning-queue</strong></div>
+              <div class="telemetry-row"><span>Event History Count:</span><strong class="highlight-val" id="tmetric-events">16 events</strong></div>
+              <div class="telemetry-row"><span>Retry Policy Handling:</span><strong class="highlight-val" id="tmetric-retries">1 Retry (Backoff 200ms)</strong></div>
+              <div class="telemetry-row"><span>Replay Determinism:</span><strong class="highlight-val" id="tmetric-determinism">100% Deterministic (4ms)</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         CONTACT SECTION
+         ================================================================ -->
+    <section class="section-container" id="contact">
+      <div class="section-divider-ornament" aria-hidden="true"><span></span></div>
+
+      <div class="section-header">
+        <span class="section-badge">Contact</span>
+        <h2 class="section-title">Let’s Build Something Exceptional</h2>
+        <p class="section-subtitle">Open to Senior Python Backend, DevOps/Cloud, and Generative AI Engineering roles &amp; architecture consulting.</p>
+      </div>
+
+      <div class="contact-card-wrapper">
+        <div class="contact-details">
+          <h3>Pranjal Shukla</h3>
+          <p class="contact-bio">
+            Senior Python Backend, DevOps, Multi-Cloud &amp; GenAI Engineer experienced in distributed microservices, Kafka event streams, Temporal &amp; Celery orchestration, polyglot databases (PostgreSQL, MongoDB, Cassandra, MySQL, Redis, Valkey), Kubernetes CI/CD, and LangGraph/RAG systems.
+          </p>
+
+          <div class="contact-methods">
+            <div class="contact-method-item">
+              <span class="method-icon">✉</span>
+              <div>
+                <div class="method-label">Direct Email</div>
+                <div class="method-value" style="display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap;">
+                  <a href="mailto:pranjalshuklaji2002@gmail.com">pranjalshuklaji2002@gmail.com</a>
+                  <button class="copy-btn" id="copy-email-btn" type="button">Copy</button>
+                </div>
+              </div>
+            </div>
+            <div class="contact-method-item">
+              <span class="method-icon">⌘</span>
+              <div>
+                <div class="method-label">GitHub</div>
+                <div class="method-value">
+                  <a href="https://github.com/Pranjal7879" target="_blank" rel="noopener noreferrer">github.com/Pranjal7879</a>
+                </div>
+              </div>
+            </div>
+            <div class="contact-method-item">
+              <span class="method-icon">⚡</span>
+              <div>
+                <div class="method-label">Backend Stack</div>
+                <div class="method-value"><span style="color: var(--accent-mint);">Python 3.12 &bull; Django 4.2</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-card">
+          <h4>Send a Direct Message</h4>
+          <p class="form-subnote">Stored in Django database and dispatched to <strong>pranjalshuklaji2002@gmail.com</strong>.</p>
+          <form id="contact-form" action="https://formsubmit.co/pranjalshuklaji2002@gmail.com" method="POST">
+            {% csrf_token %}
+            <input type="hidden" name="_subject" value="[New Portfolio Inquiry] Message for Pranjal Shukla">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="table">
+
+            <div class="form-group">
+              <label for="contact-name">Your Name</label>
+              <input type="text" id="contact-name" name="name" placeholder="E.g. Engineering Leader / Recruiter" required>
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email Address</label>
+              <input type="email" id="contact-email" name="email" placeholder="contact@company.com" required>
+            </div>
+            <div class="form-group">
+              <label for="contact-phone">Phone / WhatsApp Number</label>
+              <div class="phone-input-group">
+                <select id="contact-country-code" name="country_code" aria-label="Country code">
+                  <option value="+91" selected>🇮🇳 +91 (IN)</option>
+                  <option value="+1">🇺🇸 +1 (US/CA)</option>
+                  <option value="+44">🇬🇧 +44 (UK)</option>
+                  <option value="+971">🇦🇪 +971 (UAE)</option>
+                  <option value="+65">🇸🇬 +65 (SG)</option>
+                  <option value="+61">🇦🇺 +61 (AU)</option>
+                  <option value="+49">🇩🇪 +49 (DE)</option>
+                  <option value="+33">🇫🇷 +33 (FR)</option>
+                  <option value="+81">🇯🇵 +81 (JP)</option>
+                  <option value="+966">🇸🇦 +966 (SA)</option>
+                </select>
+                <input
+                  type="tel"
+                  id="contact-phone"
+                  name="phone"
+                  inputmode="numeric"
+                  maxlength="10"
+                  minlength="10"
+                  pattern="[0-9]{10}"
+                  placeholder="10-digit mobile number"
+                  title="Enter exactly 10 numeric digits"
+                  required
+                >
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contact-subject">Topic / Domain</label>
+              <select id="contact-subject" name="subject">
+                <option>Senior Python Backend &amp; Microservices Role</option>
+                <option>DevOps, Kubernetes &amp; Multi-Cloud (AWS / GCP / Azure)</option>
+                <option>GenAI, LangGraph &amp; Hybrid RAG Engineering</option>
+                <option>Kafka, Temporal &amp; Distributed System Design</option>
+                <option>Architecture &amp; Technical Consulting</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="4" placeholder="Discuss engineering requirements, technical challenge, or hiring needs..." required></textarea>
+            </div>
+            <div id="form-status-msg" style="margin-bottom: 1rem; font-size: 0.85rem; display: none;"></div>
+            <button type="submit" class="btn-mint-cta" id="contact-submit-btn" style="width: 100%; justify-content: center;">
+              <span id="contact-btn-label">Send Direct Inquiry to Pranjal</span>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Case Study Modal -->
+  <div class="case-modal-overlay" id="case-modal-overlay" aria-hidden="true">
+    <div class="case-modal" role="dialog" aria-modal="true" aria-labelledby="modal-project-title">
+      <div class="case-modal-header">
+        <div>
+          <span class="company-badge" id="modal-company-badge">Company</span>
+          <span class="project-domain" id="modal-domain" style="margin-left: 0.6rem;">Domain</span>
+        </div>
+        <button class="modal-close-btn" id="modal-close-btn" type="button" aria-label="Close case study">&times;</button>
+      </div>
+      <h3 class="case-modal-title" id="modal-project-title">Project Title</h3>
+      <p class="case-modal-summary" id="modal-project-summary"></p>
+
+      <div class="case-modal-section-label">Key Engineering Contributions</div>
+      <ul class="case-modal-features" id="modal-project-features"></ul>
+
+      <div class="case-modal-section-label">Production Tech Stack</div>
+      <div class="project-tags" id="modal-project-tags" style="margin-bottom: 1rem;"></div>
+
+      <div class="case-modal-footer">
+        <span class="project-stat" id="modal-project-stat"></span>
+        <a href="#contact" class="btn-pill-cta" id="modal-discuss-btn">Discuss Similar System</a>
+      </div>
+    </div>
+  </div>
+
+  {{ projects|json_script:"projects-data" }}
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-left">
+        <span class="footer-brand">Pranjal Shukla</span>
+        <p>Python Backend &bull; DevOps &bull; Multi-Cloud &bull; GenAI Engineer</p>
+      </div>
+      <div class="footer-center">
+        <span>GitHub: <a href="https://github.com/Pranjal7879" target="_blank" rel="noopener">github.com/Pranjal7879</a> &bull; <a href="mailto:pranjalshuklaji2002@gmail.com">pranjalshuklaji2002@gmail.com</a></span>
+      </div>
+      <div class="footer-right">
+        <span class="local-status">● Python 3.12 &bull; Django 4.2 Live</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="{% static 'portfolio/js/app.js' %}?v={{ static_v }}"></script>
+</body>
+</html>
