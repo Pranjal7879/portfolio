@@ -22,7 +22,7 @@ def _bootstrap_vercel_runtime():
     try:
         from django.core.management import call_command
 
-        if os.environ.get('DATABASE_URL') or not Path('/tmp/db.sqlite3').exists():
+        if os.environ.get('DATABASE_URL') or os.environ.get('POSTGRES_URL') or not Path('/tmp/db.sqlite3').exists():
             call_command('migrate', verbosity=0, interactive=False)
 
         admin_user = os.environ.get('DJANGO_SUPERUSER_USERNAME', '').strip()
