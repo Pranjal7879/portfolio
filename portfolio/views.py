@@ -5,6 +5,7 @@ from django.core.mail import send_mail
 from django.contrib.admin.views.decorators import staff_member_required
 from django.views.decorators.http import require_http_methods
 from django.views.decorators.csrf import csrf_exempt
+from django.views.decorators.cache import never_cache
 import json
 import re
 import urllib.parse
@@ -413,6 +414,7 @@ TOOL_STACK = [
 ]
 
 
+@never_cache
 def index(request):
     """Render the full portfolio website."""
     db_projects = list(Project.objects.all())

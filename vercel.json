@@ -15,8 +15,8 @@
   ],
   "routes": [
     {
-      "src": "/static/(.*)",
-      "dest": "/portfolio/static/$1"
+      "src": "/static/portfolio/(.*)",
+      "dest": "/portfolio/static/portfolio/$1"
     },
     {
       "src": "/(.*)",
