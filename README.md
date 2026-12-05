@@ -1,5 +1,7 @@
 # Pranjal Shukla — Senior Python Backend & Generative AI Engineer Portfolio
 
+> **Live Portfolio:** [https://pranjal-shukla-portfolio-indol.vercel.app/](https://pranjal-shukla-portfolio-indol.vercel.app/)
+
 A production-grade Python Django web application representing **Pranjal Shukla's** engineering portfolio, highlighting deep expertise in **Python backends, distributed microservices, event-driven streaming (Apache Kafka, Offset Explorer), workflow orchestration (Temporal.io), in-memory stores (Redis, Valkey), distributed task workers (Celery), containerization (Docker, Kubernetes), enterprise CI/CD (Jenkins, GitLab, Bitbucket), and Generative AI (LangGraph, LangChain, Whisper AI) across AWS, GCP, and Azure**.
 
 ---
