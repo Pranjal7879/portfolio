@@ -391,13 +391,14 @@ body {
   position: relative;
 }
 
-.profile-avatar-img {
-  width: 100%;
-  height: 100%;
-  border-radius: 50%;
-  object-fit: cover;
-  object-position: center 15%;
-  display: block;
+.avatar-monogram {
+  font-family: var(--font-sans);
+  font-size: 2.2rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: var(--text-heading);
+  line-height: 1;
+  user-select: none;
 }
 
 .avatar-online-dot {

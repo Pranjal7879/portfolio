@@ -11,7 +11,7 @@ import urllib.parse
 import urllib.request
 from .models import ContactMessage, Project
 
-STATIC_VERSION = "20261205_figma_v9"
+STATIC_VERSION = "20261205_figma_v10"
 
 DEFAULT_PROJECTS = [
     {
